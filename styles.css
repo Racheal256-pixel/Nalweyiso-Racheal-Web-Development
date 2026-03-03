@@ -1,0 +1,124 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #111;   /* black background */
+    color: white;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background-color: #000;   /* deep black */
+    padding: 25px 0;
+    text-align: center;
+    border-bottom: 3px solid #ff6600; /* orange accent line */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #ff6600; /* orange title */
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+/* Hover color */
+nav a:hover {
+    color: #ff6600;
+}
+
+/* Animated underline */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    left: 0;
+    bottom: -6px;
+    background-color: #ff6600;
+    transition: 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   MENU SECTION
+========================= */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* =========================
+   MENU CARD
+========================= */
+.menu-item {
+    background: white;  /* white cards */
+    margin: 20px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: 0.3s ease;
+    color: black; /* text inside cards */
+}
+
+/* Card hover effect */
+.menu-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255,102,0,0.4);
+}
+
+/* Image */
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Food Title */
+.menu-item h2 {
+    margin: 15px 0 10px;
+    font-size: 20px;
+}
+
+/* Description */
+.menu-item p {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Price */
+.menu-item span {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #ff6600; /* orange price */
+}
